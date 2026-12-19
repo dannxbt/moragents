@@ -23,7 +23,7 @@
     "react-icons": "^5.3.0",
     "react-markdown": "^9.0.0",
     "viem": "^2.8.12",
-    "wagmi": "^2.5.11"
+    "wagmi": "^2.19.5"
   },
   "devDependencies": {
     "@swc/cli": "^0.3.12",
