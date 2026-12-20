@@ -15,7 +15,7 @@ langchain-ollama==0.2.0
 tweepy==4.14.0
 uvicorn==0.31.0
 python-dateutil
-python-multipart==0.0.12
+python-multipart==0.0.31
 beautifulsoup4==4.12.3
 selenium==4.25.0
 torch
