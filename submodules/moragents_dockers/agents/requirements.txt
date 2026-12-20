@@ -4,7 +4,7 @@ protobuf==5.27.2
 scikit-learn==1.5.1
 fastapi==0.115.0
 Werkzeug==2.2.2
-web3==6.20.1
+web3==7.15.0
 pymupdf==1.22.5
 faiss-cpu==1.8.0.post1
 feedparser
